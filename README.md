@@ -56,7 +56,7 @@ The dashboard provides deep insights into his **batting performances**, helping 
 
 
 ## 👩‍💻 Author
-**Apoorva S**  
+**Apoorva **  
 MCA Student | Data & Analytics Enthusiast  
 
 ## 📜 License
